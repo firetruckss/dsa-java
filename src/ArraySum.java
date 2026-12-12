@@ -8,5 +8,12 @@ public class ArraySum {
         }
 
         System.out.println("Sum = " + sum);
+        int max = nums[0];
+        for (int x : nums) {
+            if (x > max) {
+                max = x;
+            }
+        }
+        System.out.println("Max = " + max);
     }
 }
